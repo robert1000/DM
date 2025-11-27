@@ -1,0 +1,5 @@
+{
+  "name": "AI課程招生海報",
+  "description": "一款專業的工具，利用 Gemini 進行文案撰寫，Imagen 進行視覺設計，產生高轉換率的 AI 課程招生海報。",
+  "requestFramePermissions": []
+}
